@@ -1,0 +1,83 @@
+:root{--ink:#1d1411;--sepia:#5a2f22;--terra:#9b2a1d;--accent2:#c79b3e;--teal:#5a2846;--paper:#f4e7d2;--paper2:#fbf4e7;
+--leather:#5a2846;--bandtxt:#f7e9c9;--rule:#d4b47c;--muted:#5d4636;--pagebg:#351428;--table:#5a2846;--green:#2A9D5C;
+--serif:'Palatino Linotype','Book Antiqua',Garamond,Georgia,serif;--radius:3px;--border:url("data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2260%22 height=%2246%22 viewBox=%220 0 60 46%22%3E%3Crect width=%2260%22 height=%2246%22 fill=%22%234a1f3a%22/%3E%3Crect width=%2260%22 height=%225%22 fill=%22%23c79b3e%22/%3E%3Crect y=%226.5%22 width=%2260%22 height=%221.5%22 fill=%22%23f0d58a%22/%3E%3Cpath d=%22M8 46 V26 A22 17 0 0 1 52 26 V46Z%22 fill=%22%232c1022%22/%3E%3Cpath d=%22M6 27 A24 19 0 0 1 54 27%22 fill=%22none%22 stroke=%22%23c79b3e%22 stroke-width=%223.2%22/%3E%3Cpath d=%22M26.5 6.5 h7 l-1.6 7 h-3.8Z%22 fill=%22%23f0d58a%22/%3E%3Crect x=%22-4%22 y=%2229%22 width=%228%22 height=%2217%22 fill=%22%23fbf6ea%22/%3E%3Cpath d=%22M-2 29 v17 M0 29 v17 M2 29 v17%22 stroke=%22%23b9ab8e%22 stroke-width=%22.7%22/%3E%3Crect x=%22-6%22 y=%2225%22 width=%2212%22 height=%224%22 fill=%22%23f0d58a%22/%3E%3Crect x=%2256%22 y=%2229%22 width=%228%22 height=%2217%22 fill=%22%23fbf6ea%22/%3E%3Cpath d=%22M58 29 v17 M60 29 v17 M62 29 v17%22 stroke=%22%23b9ab8e%22 stroke-width=%22.7%22/%3E%3Crect x=%2254%22 y=%2225%22 width=%2212%22 height=%224%22 fill=%22%23f0d58a%22/%3E%3Crect y=%2243.5%22 width=%2260%22 height=%222.5%22 fill=%22%23c79b3e%22/%3E%3C/svg%3E");--divider:url(img/orn-laurel.webp);--aquila:url(img/orn-aquila.webp);--wreath:url(img/orn-wreath.webp);--capital:url(img/orn-capital.webp);--shaft:url(img/orn-shaft.webp);--colbase:url(img/orn-base.webp)}
+/* Imperium · The Empire · Latin 3 Honors · Latin Advanced (middle school) · kit for the Latin S2 builder (same class names as the Sp2 S2 lesson pages) */
+*{box-sizing:border-box}
+body{margin:0;background:var(--pagebg);font-family:Lato,'Segoe UI',Arial,sans-serif;color:var(--ink);font-size:18px;line-height:1.6}
+.page{max-width:1020px;margin:0 auto;background:var(--paper);box-shadow:0 0 0 1px var(--rule),0 8px 30px rgba(0,0,0,.25)}
+.band{background:var(--leather);color:var(--bandtxt);display:flex;align-items:center;gap:12px;padding:10px 22px;position:relative}
+.band:after{content:"";position:absolute;left:0;right:0;bottom:-24px;height:24px;background:var(--border) repeat-x;background-size:auto 24px;z-index:2}
+.band img{width:40px;height:40px;border-radius:50%;background:#fff}.band b{display:block;font-size:15px}.band small{display:block;font-size:12px;opacity:.85;letter-spacing:.04em}
+.band .where{margin-left:auto;text-align:right;font-size:13px;opacity:.95}
+.hero{position:relative;margin-top:24px}
+.hero .paint{display:block;width:100%;height:320px;object-fit:cover}
+.titlecard{margin:-74px 40px 0;position:relative;background:var(--paper2);border:2px solid var(--rule);border-radius:var(--radius);padding:22px 30px 18px;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+.titlecard:before{content:"";position:absolute;left:24px;right:24px;top:-14px;height:24px;background:var(--border) repeat-x;background-size:auto 24px;opacity:.95}
+.kick{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--terra);font-weight:bold}
+h1,h2,h3{font-family:var(--serif);text-transform:none;letter-spacing:.02em}
+.titlecard h1{font-size:42px;line-height:1.12;margin:6px 0 4px;color:var(--ink)}
+.titlecard .sub{font-size:18px;color:var(--muted)}
+.caption{font-family:var(--serif);font-style:italic;font-size:14.5px;color:var(--sepia);margin:10px 40px 0}
+.info{display:flex;flex-wrap:wrap;margin:16px 40px 0;border:1px solid var(--rule);background:var(--paper2);border-radius:var(--radius)}
+.info div{flex:1 1 200px;padding:10px 14px;border-right:1px solid var(--rule)}.info div:last-child{border-right:0}
+.info .l{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}.info .v{display:block;font-weight:bold;font-size:16px}
+main{padding:8px 40px 40px}
+.card{background:var(--paper2);border:1px solid var(--rule);border-radius:var(--radius);padding:20px 24px;margin:26px 0;position:relative}
+.card h2{font-size:28px;margin:2px 0 10px;color:var(--ink)}
+.card .num{font-family:var(--serif);font-size:26px;color:var(--terra);margin-right:12px;display:inline-block}
+.divider{height:40px;background:var(--divider) no-repeat center;background-size:auto 36px;margin:10px 0}
+.wash{background:linear-gradient(100deg,color-mix(in srgb,var(--teal) 12%,transparent),transparent 60%);border-left:6px solid var(--teal)}
+.sbs{display:grid;grid-template-columns:1.05fr 1fr;gap:22px;align-items:start}
+.sbs .text{position:sticky;top:10px;background:#fff;border:1px solid var(--rule);border-radius:var(--radius);padding:14px 18px;font-family:var(--serif);font-size:20px;line-height:1.7}
+.sbs .text .en{display:block;font-family:inherit;font-size:15px;color:var(--muted);font-style:italic;margin:-2px 0 8px}
+.q{border-bottom:1px dashed var(--rule);padding:8px 0}.q b{color:var(--terra)}
+.opts button{font:inherit;font-size:16px;margin:4px 6px 0 0;padding:6px 14px;border-radius:999px;border:2px solid var(--rule);background:var(--paper);cursor:pointer}
+.opts button:hover{border-color:var(--terra)}
+.key{display:flex;flex-wrap:wrap;gap:8px}.key span{background:var(--paper);border:1px solid var(--rule);border-radius:999px;padding:4px 12px;font-size:16px}.key b{font-family:var(--serif)}
+table.forms{border-collapse:collapse;width:100%;font-size:19px;margin:6px 0}
+table.forms th{background:var(--table);color:#fff;text-align:left;padding:8px 12px;font-weight:600}
+table.forms td{border:1px solid var(--rule);padding:8px 12px;background:#fff}table.forms .end{color:var(--terra);font-weight:bold}
+.vocab{display:inline-block;width:260px;background:#fff;border:2px solid var(--rule);border-radius:var(--radius);padding:10px;text-align:center;vertical-align:top;margin:6px}
+.vocab img{width:240px;height:180px;object-fit:cover;border-radius:calc(var(--radius) / 2)}
+.vocab .w{font-family:var(--serif);font-weight:bold;font-size:22px;color:var(--ink)}.vocab .e{font-size:18px;font-weight:600;color:#333}
+.guide{display:flex;gap:18px;align-items:flex-end;margin:22px 0}.guide img{flex:0 0 auto;height:150px}
+.bubble{position:relative;background:#fff;border:2px solid var(--sepia);border-radius:16px;padding:14px 18px;font-size:17px}
+.bubble b{color:var(--terra)}
+.mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:22px}
+.mod{display:block;text-decoration:none;color:var(--ink);background:var(--paper2);border:1px solid var(--rule);border-radius:var(--radius);padding:10px 10px 14px;box-shadow:0 3px 10px rgba(0,0,0,.15);transition:transform .15s}
+.mod:hover{transform:translateY(-3px)}.mod img{display:block;width:100%;height:170px;object-fit:cover;border-radius:calc(var(--radius) / 2)}
+.mod .k{display:block;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--terra);font-weight:bold;margin:10px 0 2px}
+.mod .t{display:block;font-family:var(--serif);font-size:22px;font-weight:bold;line-height:1.2}.mod .en{display:block;font-size:14px;color:var(--muted)}
+.mod .links{display:block;font-size:13px;margin-top:6px}.mod .links a{color:var(--teal);font-weight:600;text-decoration:none}
+.anuncios{border:2px solid var(--terra);background:#fffdf7;border-radius:var(--radius);padding:14px 20px;margin:20px 0}
+footer{font-size:12px;color:var(--muted);padding:14px 40px 26px}
+@media (max-width:760px){.sbs{grid-template-columns:1fr}.sbs .text{position:static}.titlecard{margin:-50px 14px 0}main{padding:8px 16px 30px}}
+
+/* ---- David 2026-12-15, third version: realistic aquila with SPQR, imposing Corinthian marble columns, green laurel ---- */
+body{background:radial-gradient(circle at 50% 0,#6b2f54,#351428 60%,#1f0a17) fixed}
+.page{position:relative;box-shadow:0 0 0 3px var(--accent2),0 0 0 7px #4a1f3a,0 0 0 9px var(--accent2),0 14px 50px rgba(0,0,0,.55)}
+.page:before,.page:after{content:"";position:absolute;top:0;bottom:0;width:158px;background:var(--capital) center 0/158px 225px no-repeat,var(--colbase) center 100%/158px 127px no-repeat,var(--shaft) center 225px/158px 1217px repeat-y;filter:drop-shadow(0 6px 14px rgba(0,0,0,.65));pointer-events:none}
+.page:before{left:-170px}.page:after{right:-170px}@media(max-width:1370px){.page:before,.page:after{width:92px;background:var(--capital) center 0/92px 131px no-repeat,var(--colbase) center 100%/92px 74px no-repeat,var(--shaft) center 131px/92px 709px repeat-y}.page:before{left:-104px}.page:after{right:-104px}}@media(max-width:1225px){.page:before,.page:after{display:none}}
+.band{background:linear-gradient(#5a2846,#3d1830)}.band:after{height:46px;bottom:-46px;background-size:auto 46px}
+.hero{margin-top:46px}.hero .paint{height:500px;object-position:center 30%}
+.titlecard{margin-top:-96px;border:3px solid var(--accent2);text-align:center;padding-top:84px;background:linear-gradient(#fffaf0,#f8eed8);box-shadow:0 10px 30px rgba(0,0,0,.45),inset 0 0 0 5px #fff,inset 0 0 0 6px var(--accent2)}
+.titlecard:before{left:50%;right:auto;top:-316px;width:410px;height:384px;margin-left:-205px;background:var(--aquila) center/contain no-repeat;opacity:1;filter:drop-shadow(0 8px 10px rgba(0,0,0,.55))}
+.titlecard h1{font-size:56px;letter-spacing:.12em;text-transform:uppercase;color:#5a2846}
+.info{border:2px solid var(--accent2)}.divider{height:140px;background-size:min(440px,90%) auto;margin:16px 0 8px}
+.card{border:1px solid var(--accent2);border-top:8px double var(--accent2);box-shadow:0 4px 14px rgba(60,20,40,.15)}
+.card:after{content:"";position:absolute;right:16px;top:12px;width:54px;height:56px;background:var(--wreath) center/contain no-repeat;pointer-events:none}
+.card .num{color:#fff;background:#5a2846;border:2px solid var(--accent2);padding:0 12px;border-radius:3px;font-size:22px}
+.anuncios{border:2px solid var(--accent2);border-left:12px solid var(--terra)}
+/* every module stands in an arch between two Corinthian columns */
+.mod{padding:22px 48px 22px;border:0;background:var(--capital) left 0/44px 63px no-repeat,var(--colbase) left 100%/44px 35px no-repeat,var(--capital) right 0/44px 63px no-repeat,var(--colbase) right 100%/44px 35px no-repeat,var(--shaft) left 63px/44px 339px repeat-y,var(--shaft) right 63px/44px 339px repeat-y,linear-gradient(90deg,transparent 8px,var(--paper2) 8px calc(100% - 8px),transparent calc(100% - 8px));box-shadow:none;border-radius:0;margin-top:22px;position:relative;filter:drop-shadow(0 6px 10px rgba(60,20,40,.35))}
+.mod:before{content:"";position:absolute;left:-6px;right:-6px;top:-20px;height:20px;background:linear-gradient(#fbf6ea 0 7px,#c79b3e 7px 11px,#e6dcc6 11px)}
+.mod img{height:190px;border-radius:50% 50% 0 0/62% 62% 0 0;border:4px solid var(--accent2);border-bottom-width:6px}
+.mod .k:before{content:"";display:block;width:62px;height:64px;margin:0 auto 4px;background:var(--wreath) center/contain no-repeat}
+.mod .k,.mod .t,.mod .en,.mod .links{text-align:center}.mods{grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px 14px}
+footer{border-top:0;padding-top:64px;background:var(--border) top/auto 46px repeat-x;margin-top:20px}
+@media(max-width:760px){.titlecard h1{font-size:34px}.hero .paint{height:330px}.titlecard:before{width:260px;height:260px;margin-left:-130px;top:-196px}.titlecard{padding-top:72px}}
+/* David 2026-12-18: the aquila + SPQR plaque stays on the course home page only; on lesson and start pages it clipped long titles and broke the frame */
+.titlecard:before{display:none}
+body:has(.caption) .titlecard:before{display:block}
+body:not(:has(.caption)) .titlecard{margin-top:-60px;padding-top:30px}
+body:has(.caption) .titlecard{padding-top:118px}
