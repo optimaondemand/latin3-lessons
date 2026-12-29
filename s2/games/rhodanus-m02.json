@@ -1,0 +1,401 @@
+{
+ "title": "Mūrus ad Rhodanum",
+ "where": "Latin 3 Honors · Module 2 · Lesson 2.02 · The Wall on the Rhône (58 BCE)",
+ "luca": "img/luca/",
+ "audio": {
+  "amb": "games/audio/rhodanus-river.mp3",
+  "camp": "games/audio/castra-ambience.mp3",
+  "night": "games/audio/rhodanus-night.mp3",
+  "ok": [
+   "games/audio/fanfare.mp3",
+   "games/audio/fanfare2.mp3",
+   "games/audio/fanfare3.mp3"
+  ],
+  "cornu": "games/audio/cornu.mp3",
+  "oars": "games/audio/rhodanus-rafts.mp3",
+  "pila": "games/audio/rhodanus-pila.mp3",
+  "work": "games/audio/rhodanus-work.mp3",
+  "victory": "games/audio/victory.mp3",
+  "march": "games/audio/march.mp3",
+  "triumph": "games/audio/triumph.mp3"
+ },
+ "stations": [
+  {
+   "id": "imperium",
+   "kind": "imperium",
+   "x": -3.0,
+   "z": 44.5,
+   "stop": 41.2,
+   "reach": 11,
+   "word": "Caesar",
+   "mean": "Caesar gives the order",
+   "label": "Caesar at the lake",
+   "la": "Mīlitēs mūrum ___.",
+   "en": "Let the soldiers build a wall. (Caesar gives the order about his men.)",
+   "ans": "faciant",
+   "opts": {
+    "faciat": "faciat is 3rd person singular: \"let him build\". The subject is mīlitēs, more than one soldier, so the verb must be plural.",
+    "faciāmus": "faciāmus is 1st person plural, the hortatory: \"let us build\". Caesar is giving an order about the soldiers (3rd person). He is not counting himself among the builders."
+   },
+   "why": "An order about \"them\" (3rd person plural) is a jussive: faciant.",
+   "react": "The horn sounds, and the soldiers begin to raise the wall.",
+   "forms": {
+    "btn": "See all the forms of faciō",
+    "head": "faciō, facere, fēcī, factum: to make, do",
+    "cols": [
+     "Present subjunctive",
+     "Singular",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "1st person",
+      "faciam",
+      "faciāmus  (hortatory: let us)"
+     ],
+     [
+      "2nd person",
+      "faciās",
+      "faciātis"
+     ],
+     [
+      "3rd person",
+      "faciat  (jussive: let him, let her)",
+      "faciant  (jussive: let them)"
+     ]
+    ],
+    "note": "Imperative (2nd person, a command to \"you\"): fac! facite! faciō goes like capiō: capiat, capiāmus, capiant."
+   }
+  },
+  {
+   "id": "opus",
+   "kind": "opus",
+   "x": -2.6,
+   "z": 30.0,
+   "stop": 21.5,
+   "reach": 11,
+   "word": "centuriō",
+   "mean": "the centurion",
+   "label": "the centurion among his men",
+   "la": "Mūrum ___, mīlitēs!",
+   "en": "Let us fortify the wall, soldiers! (He works beside them.)",
+   "ans": "mūniāmus",
+   "opts": {
+    "mūnīte": "mūnīte is the imperative, 2nd person plural: \"fortify!\" That is a command to others. But this centurion includes himself: the English says \"let us\". That needs the 1st person plural.",
+    "mūniant": "mūniant is 3rd person plural, a jussive: \"let them fortify\". That talks about the soldiers. Here he speaks to them (mīlitēs!) and counts himself in: 1st person plural."
+   },
+   "why": "\"Let us\": 1st person plural, the hortatory: mūniāmus.",
+   "react": "The wall rises to its full sixteen feet, and the palisade is set along the top.",
+   "forms": {
+    "btn": "See all the forms of mūniō",
+    "head": "mūniō, mūnīre, mūnīvī, mūnītum: to fortify",
+    "cols": [
+     "Present subjunctive",
+     "Singular",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "1st person",
+      "mūniam",
+      "mūniāmus  (hortatory: let us)"
+     ],
+     [
+      "2nd person",
+      "mūniās",
+      "mūniātis"
+     ],
+     [
+      "3rd person",
+      "mūniat  (jussive: let him, let her)",
+      "mūniant  (jussive: let them)"
+     ]
+    ],
+    "note": "Imperative (2nd person, a command to \"you\"): mūnī! mūnīte! mūniō goes like veniō: veniat, veniāmus, veniant."
+   }
+  },
+  {
+   "id": "custodes",
+   "kind": "custodes",
+   "x": 3.2,
+   "z": 0.0,
+   "stop": -3.2,
+   "reach": 10,
+   "word": "custōdēs",
+   "mean": "the guards",
+   "label": "the guard post",
+   "la": "Nē Helvētiī flūmen ___.",
+   "en": "Let the Helvetians not cross the river.",
+   "ans": "trānseant",
+   "opts": {
+    "trānseat": "trānseat is 3rd person singular: \"let him not cross\". The subject is Helvētiī, a whole people, so the verb must be plural.",
+    "trānseāmus": "trānseāmus is 1st person plural: \"let us not cross\". The guard is a Roman speaking about the Helvetians (3rd person), not about himself and his comrades."
+   },
+   "why": "A negative order about \"them\": nē + the jussive, trānseant.",
+   "react": "The guards go to their posts along the palisade.",
+   "forms": {
+    "btn": "See all the forms of trānseō",
+    "head": "trānseō, trānsīre, trānsiī, trānsitum: to cross, go across",
+    "cols": [
+     "Present subjunctive",
+     "Singular",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "1st person",
+      "trānseam",
+      "trānseāmus  (hortatory: let us)"
+     ],
+     [
+      "2nd person",
+      "trānseās",
+      "trānseātis"
+     ],
+     [
+      "3rd person",
+      "trānseat  (jussive: let him, let her)",
+      "trānseant  (jussive: let them)"
+     ]
+    ],
+    "note": "Imperative (2nd person, a command to \"you\"): trānsī! trānsīte! The negative of a jussive or hortatory uses nē."
+   }
+  },
+  {
+   "id": "legati",
+   "kind": "legati",
+   "x": -5.6,
+   "z": -24.6,
+   "stop": -28.6,
+   "reach": 10,
+   "word": "lēgātī",
+   "mean": "the envoys",
+   "label": "the Helvetian envoys",
+   "la": "Iter per prōvinciam ___.",
+   "en": "Let us make our journey through the Province. (The envoys speak for their own people.)",
+   "ans": "faciāmus",
+   "opts": {
+    "faciant": "faciant is 3rd person plural: \"let them make\". The envoys are Helvetians speaking for themselves and their people: \"we\". That needs the 1st person plural.",
+    "facite": "facite is the imperative: \"make!\" That would order the Romans to make the journey. The envoys are asking for themselves: \"let us\"."
+   },
+   "why": "The envoys say \"let us\": 1st person plural, faciāmus.",
+   "react": "The envoys wait for the answer of Caesar.",
+   "forms": {
+    "btn": "See all the forms of faciō",
+    "head": "faciō, facere, fēcī, factum: to make, do",
+    "cols": [
+     "Present subjunctive",
+     "Singular",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "1st person",
+      "faciam",
+      "faciāmus  (hortatory: let us)"
+     ],
+     [
+      "2nd person",
+      "faciās",
+      "faciātis"
+     ],
+     [
+      "3rd person",
+      "faciat  (jussive: let him, let her)",
+      "faciant  (jussive: let them)"
+     ]
+    ],
+    "note": "Imperative (2nd person, a command to \"you\"): fac! facite! faciō goes like capiō: capiat, capiāmus, capiant."
+   }
+  },
+  {
+   "id": "responsum",
+   "kind": "responsum",
+   "x": -9.0,
+   "z": -25.0,
+   "stop": -28.6,
+   "reach": 11,
+   "word": "Caesar",
+   "mean": "Caesar answers",
+   "label": "the answer of Caesar",
+   "la": "Nē per prōvinciam ___!",
+   "en": "Let them not go through the Province!",
+   "ans": "eant",
+   "opts": {
+    "eāmus": "eāmus is 1st person plural: \"let us not go\". Caesar is not going anywhere. He speaks about the Helvetians: 3rd person plural.",
+    "īte": "īte is the imperative: \"go!\" It cannot follow nē here (a negative imperative uses nōlīte + infinitive), and the English says \"let them\", 3rd person."
+   },
+   "why": "A negative order about \"them\": nē + the jussive, eant.",
+   "react": "The envoys turn and leave. They cross back over the river as evening falls.",
+   "forms": {
+    "btn": "See all the forms of eō",
+    "head": "eō, īre, iī, itum: to go",
+    "cols": [
+     "Present subjunctive",
+     "Singular",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "1st person",
+      "eam",
+      "eāmus  (hortatory: let us)"
+     ],
+     [
+      "2nd person",
+      "eās",
+      "eātis"
+     ],
+     [
+      "3rd person",
+      "eat  (jussive: let him, let her)",
+      "eant  (jussive: let them)"
+     ]
+    ],
+    "note": "Imperative (2nd person, a command to \"you\"): ī! īte! The negative of a jussive or hortatory uses nē. A negative imperative uses nōlī, nōlīte + infinitive."
+   }
+  },
+  {
+   "id": "rates",
+   "kind": "rates",
+   "x": 50.0,
+   "z": -55.0,
+   "stop": -58.5,
+   "reach": 70,
+   "zoom": 26,
+   "word": "Helvētiī",
+   "mean": "the Helvetians",
+   "label": "night on the far bank",
+   "la": "Flūmen ___!",
+   "en": "Let us cross the river! (A warrior speaks to his people at the rafts.)",
+   "ans": "trānseāmus",
+   "opts": {
+    "trānseant": "trānseant is 3rd person plural: \"let them cross\". The warrior is going too. He rallies his own side: \"let us\".",
+    "trānsīte": "trānsīte is the imperative: \"cross!\" That sends the others while he stays behind. The English says \"let us\": he goes with them."
+   },
+   "why": "A leader who goes with his people says \"let us\": trānseāmus.",
+   "react": "The rafts push off from the far bank and come across the dark water.",
+   "forms": {
+    "btn": "See all the forms of trānseō",
+    "head": "trānseō, trānsīre, trānsiī, trānsitum: to cross, go across",
+    "cols": [
+     "Present subjunctive",
+     "Singular",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "1st person",
+      "trānseam",
+      "trānseāmus  (hortatory: let us)"
+     ],
+     [
+      "2nd person",
+      "trānseās",
+      "trānseātis"
+     ],
+     [
+      "3rd person",
+      "trānseat  (jussive: let him, let her)",
+      "trānseant  (jussive: let them)"
+     ]
+    ],
+    "note": "Imperative (2nd person, a command to \"you\"): trānsī! trānsīte! The negative of a jussive or hortatory uses nē."
+   }
+  },
+  {
+   "id": "vallum",
+   "kind": "vallum",
+   "x": 3.2,
+   "z": -62.0,
+   "stop": -72.4,
+   "reach": 12,
+   "word": "mūrus",
+   "mean": "the wall",
+   "label": "the soldiers on the wall",
+   "la": "Mūrum ___!",
+   "en": "Let us defend the wall! (The soldiers call to one another.)",
+   "ans": "dēfendāmus",
+   "opts": {
+    "dēfendant": "dēfendant is 3rd person plural: \"let them defend\". These soldiers are speaking about themselves, the men on the wall: \"let us\".",
+    "dēfendite": "dēfendite is the imperative: \"defend!\" That is a command to others. The English says \"let us\": the speaker is one of the defenders."
+   },
+   "why": "\"Let us defend\": 1st person plural, the hortatory, dēfendāmus.",
+   "react": "The soldiers run together to the palisade. Javelins fly, and the rafts turn back.",
+   "forms": {
+    "btn": "See all the forms of dēfendō",
+    "head": "dēfendō, dēfendere, dēfendī, dēfēnsum: to defend, protect",
+    "cols": [
+     "Present subjunctive",
+     "Singular",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "1st person",
+      "dēfendam",
+      "dēfendāmus  (hortatory: let us)"
+     ],
+     [
+      "2nd person",
+      "dēfendās",
+      "dēfendātis"
+     ],
+     [
+      "3rd person",
+      "dēfendat  (jussive: let him, let her)",
+      "dēfendant  (jussive: let them)"
+     ]
+    ],
+    "note": "Imperative (2nd person, a command to \"you\"): dēfende! dēfendite! dēfendō goes like dūcō: dūcat, dūcāmus, dūcant. Careful: dēfendēmus (with -ē-) is the future, \"we will defend\"."
+   }
+  },
+  {
+   "id": "socii",
+   "kind": "socii",
+   "x": 1.9,
+   "z": -80.6,
+   "stop": -90,
+   "reach": 10,
+   "word": "sociī",
+   "mean": "the allies",
+   "label": "the plea of the allies",
+   "la": "___ Caesar cum legiōnibus.",
+   "en": "Let Caesar come with the legions. (The Haedui, allies of Rome, will soon send this plea.)",
+   "ans": "Veniat",
+   "opts": {
+    "Veniant": "Veniant is 3rd person plural: \"let them come\". The subject is Caesar, one man, so the verb must be singular.",
+    "Veniāmus": "Veniāmus is 1st person plural: \"let us come\". The allies are asking about Caesar (3rd person). He is the one who must come."
+   },
+   "why": "An order or plea about \"him\": the jussive, 3rd person singular, veniat.",
+   "react": "Dawn comes. The Helvetians give up the river and move off toward the mountains.",
+   "forms": {
+    "btn": "See all the forms of veniō",
+    "head": "veniō, venīre, vēnī, ventum: to come",
+    "cols": [
+     "Present subjunctive",
+     "Singular",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "1st person",
+      "veniam",
+      "veniāmus  (hortatory: let us)"
+     ],
+     [
+      "2nd person",
+      "veniās",
+      "veniātis"
+     ],
+     [
+      "3rd person",
+      "veniat  (jussive: let him, let her)",
+      "veniant  (jussive: let them)"
+     ]
+    ],
+    "note": "Imperative (2nd person, a command to \"you\"): venī! venīte! Careful: veniet (with -e-) is the future, \"he will come\"."
+   }
+  }
+ ]
+}

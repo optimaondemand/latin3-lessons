@@ -1,0 +1,45 @@
+Murus ad Rhodanum (Latin 3 Honors S2, Module 2, Lesson 2.02) - 3D game assets, compiled 2026-12-28
+
+THE STORY
+  Caesar, De Bello Gallico 1.7 to 1.8 (58 BCE). Nothing is shown that Caesar does not report. Read 2026-12-28 at
+  thelatinlibrary.com/caesar/gall1.shtml: "milia passuum XVIIII murum in altitudinem pedum sedecim fossamque perducit",
+  "castella communit", "navibus iunctis ratibusque compluribus factis".
+  In the game the wall-walk is 3.4 m above the ground and the palisade tops out at 4.7 m (16 Roman feet = 4.74 m), with a ditch in front.
+  The river is drawn much narrower than the real Rhone (about 33 m) so that the far bank can be seen.
+
+FIGURES (lib/rhodanus/*.glb except aquila.glb)
+  Bodies, skin, eyes and hair: MakeHuman / MPFB community assets, CC0 1.0. Dress and gear modelled by our own script
+  (fourday/latin/games/kit/build_figure.py, specs rhodanus/cast.json and cast-var.json) in Blender, posed and baked.
+  Approved cast (2026-12-28): caesar, centurio, legionarius, legatus, bellator, femina.
+  Variants of the approved figures, same builder: fossor (legionary with a spade), aquilifer (legionary carrying the eagle),
+  bellator2 and ratiarius (warriors in other colors, one with a raft pole), femina2 (an older woman in other colors).
+  Roman kit is of Caesar's time: Montefortino helmet (Wikipedia, "Montefortino helmet": "the most popular helmet amongst the
+  Roman army during the Republican period"), mail shirt, oval shield, pilum.
+aquila.glb: the legion's eagle, our own model (fourday/latin/games/aquila/build_aquila.py), as in the Latin 1 camp game.
+
+WHAT THE WORLD IS MODELLED ON (pages read 2026-12-28; the models are our own, built in code in lib/rhodanus.js, no third-party meshes)
+  Rampart, palisade, ditch and towers: Caesar's own figures above; the reconstructed section of the Alesia siege works
+    (Wikipedia, "Battle of Alesia", lead picture: "A reconstructed section of the Alesia investment fortifications";
+    the article describes a palisaded rampart with towers at intervals and ditches in front);
+    the reconstructed limes at the Saalburg (Wikipedia, "Saalburg": "ditch, bank and palisade");
+    Trajan's Column, Rome, dedicated 113 CE (Wikipedia, "Trajan's Column": the reliefs show "orderly soldiers carrying out
+    ceremony and construction"). No single scene of the column was copied.
+    The towers are open timber platforms with plank breastworks. Their exact form at the Rhone is not known: Caesar says only "castella".
+  Wagons: the Dejbjerg wagons (Wikipedia, "Dejbjerg wagon": two wagons from a bog in western Jutland, deposited about 100 BCE,
+    National Museum of Denmark). Ours is a plain four-wheeled working wagon with spoked wheels; its details were NOT checked
+    against the museum's publication and should be read as a general impression of an Iron Age wagon.
+  Rafts and boats: log rafts and a pair of dugout boats joined by poles, from Caesar's words only. No ancient picture was used.
+  Tents, fires, trees, the cut bridge (the bridge at Geneva, cut by Caesar's order, 1.7) and the Jura: generic, from the text.
+
+TEXTURES (lib/rhodanus/tex; Poly Haven, CC0 1.0, polyhaven.com; the same files as the Latin 1 camp game)
+  grass_diff_1k / grass_nor_gl_1k  "Aerial Grass Rock"      raked_dirt_diff_1k        "Raked Dirt"
+  weathered_planks_diff_1k         "Weathered Planks"       bark_brown_02_diff_1k     "Bark Brown 02"
+  fabric_leather_02_diff_1k        "Fabric Leather 02"
+
+SOUND (s2/games/audio). No speech anywhere.
+  Made for the Latin 1 camp game with ElevenLabs (Optima account): castra-ambience.mp3, cornu.mp3, fanfare.mp3, fanfare2.mp3,
+    fanfare3.mp3, victory.mp3, march.mp3, triumph.mp3.
+  Made for this game in Python from filtered noise and simple tones (fourday/latin/games/rhodanus/make_sounds.py; no recordings,
+    no ElevenLabs): rhodanus-river.mp3, rhodanus-night.mp3, rhodanus-rafts.mp3, rhodanus-pila.mp3, rhodanus-work.mp3.
+
+Guide pictures: Luca (course art, s2/img/luca). 3D library: three.js r158 (MIT) with its glTF loader.
