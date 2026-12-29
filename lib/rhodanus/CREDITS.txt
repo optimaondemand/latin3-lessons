@@ -43,3 +43,10 @@ SOUND (s2/games/audio). No speech anywhere.
     no ElevenLabs): rhodanus-river.mp3, rhodanus-night.mp3, rhodanus-rafts.mp3, rhodanus-pila.mp3, rhodanus-work.mp3.
 
 Guide pictures: Luca (course art, s2/img/luca). 3D library: three.js r158 (MIT) with its glTF loader.
+
+VERSION 2 (2026-12-29, not yet live): WALKING
+  legionarius, aquilifer, legatus, bellator, bellator2 and ratiarius are now the same approved figures exported WITH their skeletons
+  (<name>_rig.glb; kit/build_figure.py ... rig): same bodies, dress and gear, standing in the same pose. Their walk is worked out in
+  lib/rhodanus.js from the distance travelled (no recorded motion clips, no third-party animation). The two women (femina, femina2)
+  are unchanged and still glide. Wagons and oxen: prepared in the engine but switched OFF ("oxen": false in s2/games/rhodanus-m02.json);
+  there is no ox model in this folder.

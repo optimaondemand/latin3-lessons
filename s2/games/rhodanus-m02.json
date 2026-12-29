@@ -19,6 +19,7 @@
   "march": "games/audio/march.mp3",
   "triumph": "games/audio/triumph.mp3"
  },
+ "oxen": false,
  "stations": [
   {
    "id": "imperium",
